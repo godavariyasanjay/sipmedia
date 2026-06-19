@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/site-footer"
 import { projects } from "@/lib/work"
 
 export const metadata: Metadata = {
-  title: "Work | Slow Down Creative",
+  title: "Work | Sip Media Agency",
   description: "Bringing brands to life with intentional design. Explore our branding and design work.",
 }
 
@@ -15,7 +15,7 @@ export default function WorkPage() {
     <main className="min-h-screen bg-background">
       <SiteHeader />
 
-      <section className="mx-auto max-w-7xl px-6 pb-8 pt-10 md:px-10 md:pb-16 md:pt-16">
+      <section className="mx-auto max-w-screen-2xl px-6 pb-8 pt-10 md:px-10 md:pb-16 md:pt-16">
         <h1 className="text-balance font-serif text-4xl leading-[1.1] text-foreground md:text-6xl lg:text-7xl">
           Bringing brands to life
           <br />
@@ -23,7 +23,7 @@ export default function WorkPage() {
         </h1>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 pb-16 md:px-10 md:pb-24">
+      <section className="mx-auto max-w-screen-2xl px-6 pb-16 md:px-10 md:pb-24">
         <div className="border-t border-foreground/20 pt-4">
           <p className="text-xs font-medium tracking-widest text-foreground/70">OUR WORK</p>
         </div>

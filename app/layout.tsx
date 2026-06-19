@@ -15,9 +15,9 @@ const fraunces = Fraunces({
 })
 
 export const metadata: Metadata = {
-  title: 'Slow Down Creative | Minneapolis Branding & Graphic Design Studio',
+  title: 'Sip Media Agency | Where brands get noticed',
   description:
-    'Slow Down Creative is a branding and graphic design studio that crafts beautiful brands for a better world. Based in Minneapolis, MN.',
+    'Sip Media Agency is a marketing and branding design studio that caffe beautiful brands for a better world. Based in Australia.',
   generator: 'v0.app',
   icons: {
     icon: [

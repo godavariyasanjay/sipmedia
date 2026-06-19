@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react"
 
 export function Cta() {
   return (
-    <section id="contact" className="mx-auto max-w-7xl px-6 py-12 md:px-10">
+    <section id="contact" className="mx-auto max-w-screen-2xl px-6 py-12 md:px-10">
       <div className="border-t border-foreground/20 pt-16" />
       <div className="relative overflow-hidden rounded-3xl">
         <div
@@ -16,13 +16,13 @@ export function Cta() {
         />
         <div className="relative px-8 py-20 md:px-14 md:py-28">
           <h2 className="text-balance font-serif text-4xl leading-tight text-foreground md:text-6xl">
-            Let{"'"}s make something great, together!
+            Let{"'"} get your brand into someone{"'"}s hands, one cup at a time!.
           </h2>
           <Link
             href="/contact"
             className="mt-8 inline-flex items-center gap-2 rounded-full border border-foreground/50 bg-background/30 px-7 py-3 text-xs font-medium tracking-widest text-foreground backdrop-blur transition-colors hover:bg-foreground hover:text-background"
           >
-            WORK WITH US
+            PARTNER WITH US
             <ArrowRight className="size-3.5" aria-hidden="true" />
           </Link>
         </div>

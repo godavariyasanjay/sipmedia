@@ -5,13 +5,13 @@ import { useState } from "react"
 const testimonials = [
   {
     quote:
-      "Slow Down Creative isn't just a name—it reflects Ashley's mindful approach to design, where slowing down at the start leads to truly intentional, standout results. I would recommend her to anyone looking for meaningful, high-quality design.",
+      "Sip Media Agency isn't just a name—it reflects Ashley's mindful approach to design, where slowing down at the start leads to truly intentional, standout results. I would recommend her to anyone looking for meaningful, high-quality design.",
     author: "DANYEL O'CONNOR",
     role: "FORMER CEO OF CRAVINGS BY CHRISSY TIEGEN",
   },
   {
     quote:
-      "Ashley's creativity and design is stellar. The team at the library appreciated her collaborative ways and ability to listen, reflect back, adapt, and stretch us to think differently. I strongly recommend Slow Down Creative for your creative and strategic needs!",
+      "Ashley's creativity and design is stellar. The team at the library appreciated her collaborative ways and ability to listen, reflect back, adapt, and stretch us to think differently. I strongly recommend Sip Media Agency for your creative and strategic needs!",
     author: "STACY OPITZ",
     role: "MARKETING MANAGER AT ST. PAUL PUBLIC LIBRARY",
   },
@@ -28,7 +28,7 @@ export function Testimonials() {
   const current = testimonials[active]
 
   return (
-    <section className="mx-auto max-w-7xl px-6 pb-8 md:px-10">
+    <section className="mx-auto max-w-screen-2xl px-6 pb-8 md:px-10">
       <div className="border-t border-foreground/20 pt-4">
         <p className="text-xs font-medium tracking-widest text-foreground/70">TESTIMONIALS</p>
       </div>

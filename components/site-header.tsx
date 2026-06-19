@@ -3,19 +3,21 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ArrowRight } from "lucide-react"
+import Image from "next/image"
 
 const navLinks = [
-  { label: "WORK", href: "/work" },
+  { label: "CAMPAIGNS", href: "/campaigns" },
   { label: "ABOUT", href: "/about" },
-  { label: "PROCESS", href: "/process" },
-  { label: "BLOG", href: "/blog" },
+  { label: "HOW IT WORKS", href: "/how-it-works" },
+  { label: "FOR CAFES", href: "/cafes" },
+  { label: "FAQs", href: "/faqs" },
 ]
 
 export function SiteHeader() {
   const pathname = usePathname()
 
-  return (
-    <header className="relative z-20 mx-auto flex max-w-7xl items-center justify-between px-6 py-6 md:px-10">
+  return ( 
+    <header className="relative z-20 mx-auto flex max-w-screen-2xl items-center justify-between px-6 py-6 md:px-10">
       <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
         {navLinks.map((link) => {
           const active = pathname === link.href
@@ -38,14 +40,23 @@ export function SiteHeader() {
         href="/"
         className="font-serif text-2xl tracking-[0.2em] text-foreground md:absolute md:left-1/2 md:-translate-x-1/2"
       >
-        SIP MEDIA
+       <div className="relative h-16 w-48">
+  <Image
+    src="/logo.png"
+    alt="Sip Media"
+    width={180}
+    height={62}
+    priority
+    className="h-auto w-auto"
+  />
+</div>
       </Link>
 
       <Link
         href="/contact"
         className="inline-flex items-center gap-2 rounded-full bg-secondary px-5 py-2.5 text-xs font-medium tracking-widest text-secondary-foreground transition-colors hover:bg-accent"
       >
-        WORK WITH US
+        PARTNER WITH US
         <ArrowRight className="size-3.5" aria-hidden="true" />
       </Link>
     </header>

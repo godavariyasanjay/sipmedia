@@ -1,59 +1,85 @@
+import {
+  Eye,
+  MapPin,
+  QrCode,
+  Users,
+  TrendingUp,
+  type LucideIcon,
+} from "lucide-react";
+
 export type Project = {
-  title: string
-  category: string
-  tag: string
-  image: string
-  bg: string
-}
+  title: string;
+  category: string;
+  tag: string;
+  image: string;
+  bg: string;
+  description: string;
+  stat1: string;
+  stat1Label: string;
+  stat1Icon: LucideIcon;
+  stat2: string;
+  stat2Label: string;
+  stat2Icon: LucideIcon;
+};
 
 export const projects: Project[] = [
   {
-    title: "Ingredients Matter",
-    category: "Sustainable Goods",
+    title: "Melbourne Roasters",
+    category: "Local Retail",
     tag: "Branding",
-    image: "/work/ingredients-matter.png",
-    bg: "bg-[oklch(0.92_0.04_210)]",
+    image: "/work/cafe1.png",
+    bg: "",
+    description: "Branded cups distributed across premium Melbourne cafés.",
+    stat1: "25,000+",
+    stat1Label: "Impressions",
+    stat1Icon: Eye,
+    stat2: "12",
+    stat2Label: "Partner Cafés",
+    stat2Icon: MapPin,
   },
+
   {
-    title: "Cravings",
-    category: "CPG",
-    tag: "Production",
-    image: "/work/cravings.png",
-    bg: "bg-card",
+    title: "FitLab Studio",
+    category: "QR Campaign",
+    tag: "Lead Generation",
+    image: "/work/cafe2.png",
+    bg: "",
+    description:"QR-powered campaign driving new member signups.",
+    stat1: "380+",
+    stat1Label: "QR Scans",
+    stat1Icon: QrCode,
+    stat2: "67",
+    stat2Label: "Signups",
+    stat2Icon: Users,
   },
+
   {
-    title: "Saint Paul Public Library",
+    title: "Community Food Drive",
     category: "Non-Profit",
-    tag: "Campaign Execution",
-    image: "/work/saint-paul-library.png",
-    bg: "bg-[oklch(0.88_0.06_190)]",
+    tag: "Awareness",
+    image: "/work/cafe3.png",
+    bg: "",
+    description:"Community awareness campaign supporting local causes.",
+    stat1: "8",
+    stat1Label: "Partner Cafés",
+    stat1Icon: MapPin,
+
+    stat2: "1,200+",
+    stat2Label: "Visits",
+    stat2Icon: TrendingUp,
   },
   {
-    title: "Stamps",
-    category: "E-Commerce",
+    title: "Summer Campaign",
+    category: "Local Retail",
     tag: "Branding",
-    image: "/work/stamps.png",
-    bg: "bg-[oklch(0.86_0.16_95)]",
+    image: "/work/cafe4.png",
+    bg: "",
+    description:"Branded cups distributed across premium Melbourne cafés.",
+    stat1: "25,000+",
+    stat1Label: "Impressions",
+    stat1Icon: Eye,
+    stat2: "12",
+    stat2Label: "Partner Cafés",
+    stat2Icon: MapPin,
   },
-  {
-    title: "Buz Pop",
-    category: "CPG",
-    tag: "Packaging",
-    image: "/work/buz-pop.png",
-    bg: "bg-card",
-  },
-  {
-    title: "Quentin Nell",
-    category: "Digital Marketing",
-    tag: "Branding",
-    image: "/work/quentin-nell.png",
-    bg: "bg-[oklch(0.88_0.05_150)]",
-  },
-  {
-    title: "Casamia",
-    category: "Home & Renovation",
-    tag: "Branding",
-    image: "/work/casamia.png",
-    bg: "bg-[oklch(0.9_0.06_50)]",
-  },
-]
+];

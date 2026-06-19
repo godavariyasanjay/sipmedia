@@ -168,3 +168,37 @@
     @apply font-sans;
   }
 }
+
+@keyframes instagram-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.instagram-marquee {
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+}
+
+.instagram-marquee-track {
+  animation: instagram-marquee 34s linear infinite;
+}
+
+.instagram-marquee:hover .instagram-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .instagram-marquee-track {
+    animation: none;
+  }
+}

@@ -2,24 +2,25 @@ import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 const siteLinks = [
-  { label: "HOME", href: "/" },
-  { label: "WORK", href: "/work" },
-  { label: "PROCESS", href: "/process" },
-  { label: "CONTACT", href: "/contact" },
+  { label: "CAMPAIGNS", href: "/campaigns" },
+  { label: "ABOUT", href: "/about" },
+  { label: "HOW IT WORKS", href: "/how-it-works" },
+  { label: "FOR CAFES", href: "/cafes" },
+  { label: "BLOG", href: "/blog" },
 ]
 const socialLinks = [
-  { label: "LINKEDIN", href: "https://www.linkedin.com/company/slow-down-creative" },
-  { label: "INSTAGRAM", href: "https://www.instagram.com/slowdown.creative/" },
-  { label: "PINTEREST", href: "https://www.pinterest.com/slowdowncreative/" },
+  { label: "LINKEDIN", href: "https://www.linkedin.com/company/sipmedia" },
+  { label: "INSTAGRAM", href: "https://www.instagram.com/sipmedia/" },
+  { label: "PINTEREST", href: "https://www.pinterest.com/sipmedia/" },
   {
     label: "OUR STUDIO PLAYLISTS",
-    href: "https://open.spotify.com/user/316ydpvmpad5jb43whc5ykmyv4ni",
+    href: "https://pristinit.com",
   },
 ]
 
 export function SiteFooter() {
   return (
-    <footer className="mx-auto max-w-7xl px-6 pb-12 pt-8 md:px-10">
+    <footer className="mx-auto max-w-screen-2xl px-6 pb-12 pt-8 md:px-10">
       <div className="grid grid-cols-1 gap-12 border-t border-foreground/20 pt-12 md:grid-cols-4">
         <div>
           <p className="text-xs font-semibold tracking-widest text-foreground">WEBSITE</p>
@@ -82,9 +83,9 @@ export function SiteFooter() {
       </div>
 
       <div className="mt-12 flex flex-col gap-2 border-t border-foreground/20 pt-6 text-xs tracking-widest text-foreground/60 sm:flex-row sm:items-center sm:justify-between">
-        <p>PROUDLY LAKOTA WOMAN OWNED</p>
-        <p>&copy;2026 SLOW DOWN CREATIVE, LLC.</p>
-        <p>BASED IN MINNEAPOLIS, MN</p>
+        
+        <p>&copy;2026 SIP MEDIA AGENCY, LLC.</p>
+        <p>PROUDLY DEVELOPED BY PRISTINIT</p>
       </div>
     </footer>
   )
