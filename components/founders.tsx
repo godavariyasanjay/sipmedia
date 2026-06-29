@@ -2,14 +2,14 @@
 
 import { useState } from "react"
 import Image from "next/image"
-import { ArrowRight } from "lucide-react"
+import { BASE_PATH } from "@/lib/path"
 
 const founders = [
   {
     id: 0,
     name: "Pary Gohil",
     role: "Founder & Growth Strategist",
-    image: "/founder-pary.jpg",
+    image: `${BASE_PATH}/logos/founder-pary.jpg`, 
     title:
       "Transforming everyday coffee moments into meaningful brand connections.",
     content:
@@ -19,7 +19,7 @@ const founders = [
     id: 1,
     name: "Jitendra Raichura",
     role: "Co-Founder & Partnerships Lead",
-    image: "/founder-jitendra.jpg",
+    image: `${BASE_PATH}/logos/founder-jitendra.jpg`, 
     title:
       "Building the partnerships that power every successful Sip Media campaign.",
     content:
@@ -33,15 +33,15 @@ export function Founders() {
   const founder = founders[activeFounder]
 
   return (
-    <section className="relative overflow-hidden py-24">
-      <div className="mx-auto max-w-screen-2xl px-6 md:px-10">
-
-        {/* Heading */}
+    <section className="mx-auto max-w-screen-2xl px-6 py-10 md:px-10 md:py-12">
+      
+      <div className="border-t border-foreground/20 pt-4">
+        <p className="text-sm font-semibold uppercase tracking-[0.10em] text-foreground">
+          MEET OUR FOUNDER
+        </p>
+      </div>
+       {/* Heading */}
         <div className="mb-16">
-          <p className="text-xs font-medium tracking-[0.2em] text-foreground/60">
-           MEET OUR FOUNDER
-          </p>
-
           <h2 className="mt-6 font-serif text-3xl text-foreground md:text-5xl">
             Meet the Visionaries
             <br />
@@ -49,6 +49,8 @@ export function Founders() {
           </h2>
         </div>
 
+
+      <div className="mx-auto max-w-screen-2xl">
         {/* Main Grid */}
         <div className="grid items-center gap-12 lg:grid-cols-[320px_1fr_320px]">
 
@@ -65,7 +67,7 @@ export function Founders() {
               }`}
             >
               <Image
-                src="/pary.png"
+              src={`${BASE_PATH}/pary.png`} 
                 alt="Pary Gohil"
                 width={500}
                 height={650}
@@ -116,11 +118,6 @@ export function Founders() {
                 />
               ))}
             </div>
-
-            <button className="mt-10 inline-flex items-center gap-2 text-sm font-medium tracking-wide transition-all hover:gap-3">
-              LEARN MORE
-              <ArrowRight className="size-4" />
-            </button>
           </div>
 
           {/* Right Founder */}
@@ -136,7 +133,7 @@ export function Founders() {
               }`}
             >
               <Image
-                src="/jitendra.png"
+              src={`${BASE_PATH}/jitendra.png`} 
                 alt="Jitendra Raichura"
                 width={500}
                 height={650}
@@ -158,12 +155,6 @@ export function Founders() {
         </div>
       </div>
 
-      {/* Decorative Elements */}
-      <div className="absolute left-[10%] top-[50%] hidden h-10 w-10 rounded-full border border-[#D4A62A]/20 lg:block" />
-
-      <div className="absolute right-[12%] top-[18%] hidden h-16 w-8 rotate-12 rounded-full bg-[#D4A62A]/10 lg:block" />
-
-      <div className="absolute right-[20%] bottom-[12%] hidden h-8 w-8 rounded-full border border-[#D4A62A]/20 lg:block" />
     </section>
   )
 }

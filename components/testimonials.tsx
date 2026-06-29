@@ -1,25 +1,26 @@
 "use client"
-
+import Image from "next/image"
 import { useState } from "react"
+import { BASE_PATH } from "@/lib/path"
 
 const testimonials = [
   {
     quote:
-      "Sip Media Agency isn't just a name—it reflects Ashley's mindful approach to design, where slowing down at the start leads to truly intentional, standout results. I would recommend her to anyone looking for meaningful, high-quality design.",
-    author: "DANYEL O'CONNOR",
-    role: "FORMER CEO OF CRAVINGS BY CHRISSY TIEGEN",
+      "SipMedia helped us reach local customers in a way traditional advertising never could. The branded coffee cups created genuine conversations inside our café and delivered real visibility for our business.",
+    author: "SARAH MITCHELL",
+    role: "OWNER, MELBOURNE CAFÉ GROUP",
   },
   {
     quote:
-      "Ashley's creativity and design is stellar. The team at the library appreciated her collaborative ways and ability to listen, reflect back, adapt, and stretch us to think differently. I strongly recommend Sip Media Agency for your creative and strategic needs!",
-    author: "STACY OPITZ",
-    role: "MARKETING MANAGER AT ST. PAUL PUBLIC LIBRARY",
+      "The SipMedia team made the entire process effortless—from design and production to campaign execution. Their attention to detail and premium approach elevated both our brand and our customer experience.",
+    author: "DANIEL ROBERTS",
+    role: "MARKETING DIRECTOR, LOCAL LIFESTYLE BRAND",
   },
   {
     quote:
-      "Our meetings ended up being my favorite of the entire process—I'd bring feedback and feelings from my cross-functional team and we would leave with a clear direction that was energizing, exciting, and strategically aligned. All while Ashley stuck to the creative concept and ensured cohesion. I can't wait to hire her again.",
-    author: "ANGIE ANGER",
-    role: "DIRECTOR OF MARKETING AT AMERICAN PUBLIC MEDIA",
+      "Partnering with SipMedia brought new opportunities to our café while maintaining our premium identity. The campaigns felt authentic, and our customers genuinely engaged with the branded cup experience.",
+    author: "EMMA COLLINS",
+    role: "OWNER, SPECIALTY COFFEE CAFÉ",
   },
 ]
 
@@ -29,18 +30,19 @@ export function Testimonials() {
 
   return (
     <section className="mx-auto max-w-screen-2xl px-6 pb-8 md:px-10">
+      
       <div className="border-t border-foreground/20 pt-4">
-        <p className="text-xs font-medium tracking-widest text-foreground/70">TESTIMONIALS</p>
+        <p className="text-sm font-semibold uppercase tracking-[0.10em] text-foreground">TESTIMONIALS</p>
       </div>
-
-      <div className="mx-auto mt-12 max-w-3xl text-center">
+<div className="mx-auto mt-10 grid  gap-16 lg:grid-cols-[1.3fr_500px] lg:items-center">
+      <div className="mt-10 max-w-3xl">
         <blockquote className="text-balance font-serif text-xl italic leading-relaxed text-foreground sm:text-2xl md:text-3xl">
           {"\u201C"}
           {current.quote}
           {"\u201D"}
         </blockquote>
 
-        <div className="mt-8 flex justify-center" aria-hidden="true">
+        <div className="mt-8 flex " aria-hidden="true">
           <span className="block h-3 w-6 rounded-b-full bg-foreground" />
         </div>
 
@@ -48,7 +50,7 @@ export function Testimonials() {
           {current.author} - {current.role}
         </p>
 
-        <div className="mt-8 flex items-center justify-center gap-2">
+        <div className="mt-8 flex items-center  gap-2">
           {testimonials.map((t, index) => (
             <button
               key={t.author}
@@ -62,6 +64,26 @@ export function Testimonials() {
           ))}
         </div>
       </div>
+       {/* Right Side Image */}
+  <div className="relative overflow-hidden rounded-[10px]">
+ <Image
+        src={`${BASE_PATH}/testimonial.png`}
+        alt="SipMedia Cups"
+        width={500}
+        height={400}
+        priority
+        className="
+           h-auto
+      w-full
+      rounded-[10px]
+      object-cover"
+      />
+    
+
+    {/* Optional gradient */}
+    <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+  </div>
+</div>
     </section>
   )
 }

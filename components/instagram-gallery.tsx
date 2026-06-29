@@ -1,36 +1,38 @@
 import Image from "next/image";
 import { Camera } from "lucide-react";
+import Link from "next/link";
+import { BASE_PATH } from "@/lib/path"
 
 const posts = [
   {
     title: "Morning pickup",
     location: "Neighborhood Cafe",
-    image: "/gallery/cafe1.png",
+    image: `${BASE_PATH}/gallery/cafe1.png`,
   },
   {
     title: "Counter moment",
     location: "Coffee Bar",
-    image: "/gallery/cafe2.png",
+    image: `${BASE_PATH}/gallery/cafe2.png`,
   },
   {
     title: "Window seat",
     location: "Corner Espresso",
-    image: "/gallery/cafe3.png",
+    image: `${BASE_PATH}/gallery/cafe3.png`,
   },
   {
     title: "Table service",
     location: "Local Roastery",
-    image: "/gallery/cafe4.png",
+    image: `${BASE_PATH}/gallery/cafe4.png`,
   },
   {
     title: "Cafe rush",
     location: "Downtown Coffee",
-    image: "/gallery/cafe1.png",
+    image: `${BASE_PATH}/gallery/cafe1.png`,
   },
   {
     title: "Brand recall",
     location: "Daily Brew",
-    image: "/gallery/cafe3.png",
+    image: `${BASE_PATH}/gallery/cafe3.png`,
   },
 ];
 
@@ -77,22 +79,22 @@ function GalleryPost({ post }: { post: (typeof posts)[number] }) {
 
 export function InstagramGallery() {
   return (
-    <section className="overflow-hidden py-16 md:py-24">
+    <section className="overflow-hidden py-16 md:py-16">
       <div className="mx-auto max-w-screen-2xl px-6 md:px-10">
         <div className="border-t border-foreground/20 pt-4">
-          <p className="text-xs font-medium tracking-widest text-foreground/70">
+          <p className="text-sm font-semibold uppercase tracking-[0.10em] text-foreground">
             INSTAGRAM GALLERY
           </p>
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-foreground/10 bg-white px-4 py-2 shadow-sm">
+            {/* <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-foreground/10 bg-white px-4 py-2 shadow-sm">
               <Camera  className="size-4" />
               <span className="text-sm font-medium">
                 @sipmediaau
               </span>
-            </div>
+            </div> */}
 
             <h2 className="text-balance font-serif text-3xl leading-tight text-foreground md:text-5xl">
               Real campaigns.
@@ -110,15 +112,15 @@ export function InstagramGallery() {
               advertising inspiration from across Melbourne.
             </p>
 
-            <a
-              href="https://instagram.com/sipmediaau"
+            <Link
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 rounded-full border border-foreground/20 px-5 py-3 text-xs font-medium tracking-widest text-foreground transition-all hover:bg-foreground hover:text-background"
             >
               <Camera  className="size-4" />
               FOLLOW @SIPMEDIAAU
-            </a>
+            </Link>
           </div>
         </div>
       </div>

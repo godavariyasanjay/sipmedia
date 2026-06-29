@@ -8,43 +8,45 @@ import {
   MapPin,
   Megaphone,
   UsersRound,
+  Sparkles,
 } from "lucide-react"
 import { SiteHeader } from "@/components/site-header"
 import { Cta } from "@/components/cta"
 import { SiteFooter } from "@/components/site-footer"
+import { BASE_PATH } from "@/lib/path"
 
 export const metadata: Metadata = {
-  title: "How It Works | Sip Media Agency",
+  title: "How Coffee Cup Advertising Works | SipMedia Melbourne",
   description:
-    "See how SipMedia connects brands with premium cafe networks, branded coffee cups, engaged audiences, and measurable campaign impact.",
+    "See how SipMedia turns everyday coffee cups into local brand advertising — from café partnerships to branded cups and measurable campaign results.",
 }
 
 const steps = [
   {
     label: "Network Selection",
     title: "Premium Cafe Networks",
-    body: "We place your campaign inside high-footfall cafes in the neighborhoods and customer locations that matter most to your brand.",
+    body: "We place your campaign inside high-foot-traffic cafés in the Melbourne neighborhoods and customer locations that matter most to your brand.",
     icon: MapPin,
-    details: ["Targeted local placement", "Trusted everyday spaces", "High-visibility customer moments"],
+    details: ["Targeted local placement ", "Trusted everyday spaces", "High-visibility customer moments"],
   },
   {
     label: "Cup Branding",
     title: "Branded Coffee Cups",
-    body: "Your message is printed on coffee cups that customers hold, carry, photograph, and remember throughout their day.",
+    body: "Your message is printed directly onto coffee cups that customers hold, carry, photograph, and remember throughout their day.",
     icon: Coffee,
     details: ["Custom campaign artwork", "Tactile brand interaction", "Natural daily visibility"],
   },
   {
     label: "Daily Engagement",
     title: "Engaged Audience",
-    body: "Cafe customers encounter your brand in a relaxed, trusted environment, creating a positive connection without interrupting their routine.",
+    body: "Café customers encounter your brand in a relaxed, trusted environment, creating a positive connection without interrupting their routine.",
     icon: UsersRound,
     details: ["Thousands of daily impressions", "Context people already enjoy", "Strong local recall"],
   },
   {
     label: "Campaign Reporting",
     title: "Measurable Impact",
-    body: "We help you understand performance through campaign insights, reach indicators, and reporting that makes the value clear.",
+    body: "We help you understand performance through campaign insights, reach indicators, and reporting that makes the value of your investment clear.",
     icon: BarChart3,
     details: ["Reach and impression tracking", "Location-level insights", "Campaign performance support"],
   },
@@ -73,46 +75,62 @@ export default function HowItWorksPage() {
     <main className="min-h-screen bg-background">
       <SiteHeader />
 
-      <section className="mx-auto max-w-screen-2xl px-6 pb-12 pt-10 md:px-10 md:pb-20 md:pt-16">
-        <div className="mx-auto max-w-5xl text-center">
-         <div className="mb-6 flex justify-center">
-      <div className="h-2 w-2 rounded-full bg-[#D4A62A]" />
+ <section className="bg-secondary py-20 md:py-28">
+
+  <div className="mx-auto max-w-screen-2xl px-6 md:px-10">
+
+    <div className="mx-auto max-w-5xl text-center">
+
+      {/* Accent Dot */}
+    <div className="mb-6 flex justify-center">
+  <Sparkles className="h-6 w-6 text-foreground" />
+</div>
+
+      <h1 className="text-balance font-serif text-3xl leading-[1.2] text-foreground md:text-5xl lg:text-6xl">
+        <span className="text-accent"><em>How coffee cup advertising works</em></span>
+        <br />
+        — SipMedia's Melbourne Campaign process.
+      </h1>
+ 
+      <p className="mx-auto mt-5 leading-relaxed">
+       From café placement to campaign reporting, every SipMedia campaign turns everyday coffee moments <br/> into measurable brand visibility across Melbourne.
+      </p>
+
     </div>
 
-    <h1 className="text-balance font-serif text-4xl leading-[1.1] text-foreground md:text-6xl lg:text-7xl">
-      How SipMedia puts
-      <br />
-      your brand directly into
-      <br />
-       moments customers love.
-    </h1>
-       </div>
-      </section>
+  </div>
 
-      <section className="mx-auto max-w-screen-2xl px-6 pb-16 md:px-10 md:pb-24">
+</section>
+
+
+    
+      <section className="mx-auto max-w-screen-2xl px-6 py-12 md:px-10 md:py-16">
         <div className="border-t border-foreground/20 pt-4">
-          <p className="text-xs font-medium tracking-widest text-foreground/70">
+          <p className="text-sm font-semibold uppercase tracking-[0.10em] text-foreground">
             CAMPAIGN JOURNEY
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end lg:gap-16">
+        <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
+       <div>
           <h2 className="text-balance font-serif text-3xl leading-tight text-foreground md:text-5xl lg:col-span-7">
             From cafe placement to campaign reporting, each step is built for clarity.
           </h2>
-          <div className="lg:col-span-5">
+          </div>
+          <div>
+          <div>
             <p className="leading-relaxed text-muted-foreground">
-              SipMedia turns everyday coffee moments into memorable brand touchpoints through
-              premium cafe partnerships, beautifully branded cups, and practical campaign insights.
+              SipMedia turns everyday coffee moments into memorable brand touchpoints through premium café partnerships, beautifully branded cups, and practical campaign reporting — all across Melbourne's busiest café neighborhoods.
             </p>
             <Link
-              href="/contact"
+              href={`${BASE_PATH}/cafe-partnership`}
               className="mt-8 inline-flex items-center gap-2 rounded-full border border-foreground/40 px-6 py-3 text-xs font-medium tracking-widest text-foreground transition-colors hover:bg-foreground hover:text-background"
             >
               START A CAMPAIGN
               <ArrowRight className="size-3.5" aria-hidden="true" />
             </Link>
           </div>
+        </div>
         </div>
 
         <div className="mt-16 space-y-16 md:space-y-20">
@@ -130,7 +148,7 @@ export default function HowItWorksPage() {
                 >
                   <div className="grid grid-cols-[auto_1fr] gap-5 md:gap-7">
                     <div className="flex flex-col items-center gap-4">
-                      <span className="font-mono text-5xl leading-none text-accent-foreground md:text-6xl">
+                      <span className="font-mono text-5xl leading-none  text-foreground md:text-6xl">
                         {String(index + 1).padStart(2, "0")}
                       </span>
                       <span className="h-24 w-px bg-foreground/25" aria-hidden="true" />
@@ -185,11 +203,11 @@ export default function HowItWorksPage() {
         </div>
       </section>
 
-      <section className="bg-secondary/40 py-16 md:py-24">
+      <section className="bg-secondary/80 py-16 md:py-24">
         <div className="mx-auto max-w-screen-2xl px-6 md:px-10">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-5">
-              <p className="text-xs font-medium tracking-widest text-foreground/70">
+              <p className="text-sm font-semibold uppercase tracking-[0.10em] text-foreground">
                 WHY BRANDS LOVE SIPMEDIA
               </p>
               <h2 className="mt-6 text-balance font-serif text-3xl leading-tight text-foreground md:text-5xl">
@@ -219,29 +237,26 @@ export default function HowItWorksPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-screen-2xl px-6 py-16 md:px-10 md:py-24">
-        <div className="grid grid-cols-1 gap-10 border-t border-foreground/20 pt-10 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-5">
-            <p className="text-xs font-medium tracking-widest text-foreground/70">
-              CAMPAIGN SUPPORT
-            </p>
-            <h2 className="mt-6 font-serif text-3xl leading-tight text-foreground md:text-5xl">
-              Clear inputs, thoughtful execution, useful reporting.
-            </h2>
-          </div>
+      <section className="mx-auto max-w-screen-2xl px-6 py-16 md:px-10 md:py-18">
+        <div className="border-t border-foreground/20 pt-4">
+        <p className="text-sm font-semibold uppercase tracking-[0.10em] text-foreground"> CAMPAIGN SUPPORT</p>
+      </div>
+<div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
+       <div>
+          <h2 className="font-serif text-4xl text-foreground md:text-5xl"> Clear inputs, thoughtful execution, useful reporting.</h2>
+        </div>
+
+
+        <div>
           <div className="space-y-5 leading-relaxed text-muted-foreground lg:col-span-7">
             <p>
-              Each campaign begins with your goals: audience, location, timing, message, and the
-              impression you want to leave. From there, SipMedia helps align cafe selection, cup
-              distribution, and campaign creative so the final experience feels cohesive in the
-              hands of real customers.
+             Each campaign begins with your goals — audience, location, timing, and message — and the impression you want to leave. From there, SipMedia aligns café selection, cup distribution, and campaign creative so the final experience feels cohesive in the hands of real Melbourne customers.
             </p>
             <p>
-              After launch, you receive practical reporting that helps you understand reach,
-              customer exposure, and campaign performance, so your brand can keep learning and
-              building momentum.
+              After launch, you receive practical reporting that helps you understand reach, customer exposure, and campaign performance — so your brand can keep learning and building momentum.
             </p>
           </div>
+        </div>
         </div>
       </section>
 

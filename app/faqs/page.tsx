@@ -1,42 +1,54 @@
 import type { Metadata } from "next"
-import Image from "next/image"
-import { ArrowUpRight } from "lucide-react"
 import { SiteHeader } from "@/components/site-header"
 import { Cta } from "@/components/cta"
 import { SiteFooter } from "@/components/site-footer"
 import { FaqAccordion } from "@/components/faq-accordion"
+import { Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "FAQs | Sip Media Agency",
+  title: "Coffee Cup Advertising FAQs | SipMedia Melbourne",
   description:
-    "Stories, ideas, and creative sparks. The latest studio news, insights, and everything that inspires us.",
+    "Got questions about coffee cup advertising, café partnerships, or campaign pricing? Find answers about how SipMedia connects Melbourne brands and cafés.",
 }
 
 const faqs = [
   {
+    question: "What is coffee cup advertising?",
+    answer: "Coffee cup advertising is a local marketing channel where your brand message is printed directly onto takeaway coffee cups served at partner cafés. Customers carry, hold, and engage with your brand throughout their day — creating natural, repeated visibility without interrupting their routine.",
+  },
+  {
     question: "What types of brands do you work with?",
-    answer:
-      "We collaborate with brands across many industries, and we're especially inspired by those that are purpose driven. We're a great fit for teams who care about people, the planet, and creating positive change in the world. Our best work happens with brands who are here to uplift, inspire, and support their communities in meaningful ways. ☻\n\nWe've worked with organizations in non-profits, sustainability, food and beverage, CPG, health and wellness, ecommerce, education, finance, tech, and beyond. If your industry isn't listed but our values resonate with you, we'd still love to hear from you!",
+    answer: "We partner with local businesses of all sizes — from real estate agents and fitness studios to healthcare providers and retail brands — looking for genuine, local-community advertising across Melbourne.",
   },
   {
-    question: "What is your average project price?",
+    question: "How much does a coffee cup advertising campaign cost?",
     answer:
-      "Our brand identity projects start at $6,000. Pricing can vary depending on the brand tools you need, the depth of the rebrand or refresh, and the size and needs of your organization. To get a more accurate estimate, we'd love to schedule an introduction call together to get to know more about you and your project. This will give us everything we need to know to create a custom quote tailored to your goals. Reach out to us at hello@slowdowncreative to get started.",
+      "Campaign pricing depends on the number of partner cafés, campaign duration, and cup volume. Get in touch and we'll tailor a package to your goals and budget.",
   },
   {
-    question: "How long does a branding or design project typically take?",
+    question: "How long does a typical campaign run?",
     answer:
-      "Our brand identity projects typically take between 6-8 weeks from start to finish. Our website design projects take around 6-8 weeks as well. These estimates can vary pending client availability, holidays, or out of offices. For other types of projects it's best for us to jump on a call together and discuss our current availability and schedule. If you're thinking of a rebrand or design work in your future, don't hesitate to reach out! It's best to reach out at least 2 months in advance prior to starting a project to make sure we have upcoming availability. We have busy seasons and tend to fill up our books quickly.",
+      "Most campaigns run for 4–12 weeks, though we offer flexible durations to match your marketing calendar and goals.",
   },
   {
-    question: "Do I need to be in Minneapolis, MN to work with you?",
+    question: "Do I need to be based in Melbourne to advertise with SipMedia?",
     answer:
-      "Not at all! We operate our meetings from Zoom and have systems in place that make it effortless to work from anywhere. We are happy to collaborate with clients from all over the United States and Globally.",
+      "Our café network is based across Melbourne, so campaigns are best suited to brands targeting Melbourne customers and neighborhoods.",
   },
-  {
-    question: "What makes Sip Media Agency different?",
+   {
+    question: "How do I become a partner café?",
     answer:
-      "Whether we're working together on a brand identity or a graphic design project, our goal is to bring more ease, clarity, and connection into the process. We're here not just to create beautiful work, but to build genuine connections. Sip Media Agency isn't just a design service. It's a philosophy. We believe that when we slow down, we make space for creativity, rest, and intention. Our hope is that every client walks away not only with a brand or project they love, but also with a renewed sense of calm, confidence, and clarity.",
+      "Apply through our Café Partnership Application — we review submissions based on location, foot traffic, and audience fit, and only partner with a limited number of cafés per suburb.",
+  },
+   {
+    question: "What's in it for my café?",
+    answer:
+      "Partner cafés receive free or subsidized premium branded cups, helping reduce packaging costs, plus the opportunity to earn ongoing revenue share — with no extra work for your staff.",
+  },
+   {
+    question: "What makes SipMedia different from other local advertising?",
+    answer:
+      "Unlike digital ads people scroll past, coffee cup advertising puts your brand directly in someone's hand for the twenty-plus minutes they're holding their coffee — a personal, trusted, and hard-to-ignore touchpoint.",
   },
 ]
 
@@ -45,42 +57,46 @@ export default function FaqsPage() {
     <main className="min-h-screen bg-background">
       <SiteHeader />
 
-     <section className="mx-auto max-w-screen-2xl px-6 py-12 md:px-10 md:py-16">
-  <div className="mx-auto max-w-5xl text-center">
+    <section className="bg-secondary py-20 md:py-28">
 
-    {/* Accent Dot */}
+  <div className="mx-auto max-w-screen-2xl px-6 md:px-10">
+
+    <div className="mx-auto max-w-5xl text-center">
+
+      {/* Accent Dot */}
     <div className="mb-6 flex justify-center">
-      <div className="h-2 w-2 rounded-full bg-[#D4A62A]" />
+  <Sparkles className="h-6 w-6 text-foreground" />
+</div>
+
+      <h1 className="text-balance font-serif text-3xl leading-[1.1] text-foreground md:text-5xl lg:text-6xl">
+        Got Questions? 
+        <br />
+       We've Got Answers.
+      </h1>
+
+      <p className="mx-auto mt-5 max-w-xl leading-relaxed">
+       Everything you need to know about SipMedia, coffee cup advertising, café partnerships, campaign pricing, and how it all works across Melbourne.
+      </p>
+
     </div>
 
-    <h1 className="text-balance font-serif text-4xl leading-[1.1] text-foreground md:text-6xl lg:text-7xl">
-      Stories, Ideas, and
-      <br />
-      Creative Sparks.
-    </h1>
-
-    <p className="mx-auto mt-5 max-w-xl leading-relaxed text-muted-foreground">
-       Discover coffee cup advertising insights, campaign strategies,
-      branding inspiration, café partnerships, and the latest updates
-      from Sip Media.
-    </p>
-
   </div>
+
 </section>
 
      {/* FAQ */}
            <section className="mx-auto max-w-screen-2xl px-6 py-12 md:px-10 md:py-16">
   <div className="border-t border-foreground/20 pt-4">
-    <p className="text-xs font-medium tracking-[0.2em] uppercase text-foreground/70">
+    <p className="text-sm font-semibold uppercase tracking-[0.10em] text-foreground">
       FAQs
     </p>
   </div>
 
-  <div className="mt-10 grid gap-16 lg:grid-cols-[1fr_1.2fr]">
+  <div className="mt-8 grid gap-16 lg:grid-cols-[1fr_1.2fr]">
     
     {/* Left Side */}
     <div>
-      <h2 className="font-serif text-5xl leading-tight text-foreground md:text-6xl">
+      <h2 className="font-serif text-3xl leading-tight text-foreground md:text-5xl"> 
         Frequently Asked
       </h2>
 

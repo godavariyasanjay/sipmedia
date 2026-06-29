@@ -1,25 +1,25 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
+import { BASE_PATH } from "@/lib/path"
 
 const siteLinks = [
-  { label: "CAMPAIGNS", href: "/campaigns" },
-  { label: "ABOUT", href: "/about" },
-  { label: "HOW IT WORKS", href: "/how-it-works" },
-  { label: "FOR CAFES", href: "/cafes" },
-  { label: "BLOG", href: "/blog" },
+    { label: "HOME", href: `${BASE_PATH}/` },
+    { label: "ABOUT", href: `${BASE_PATH}/about` },
+    { label: "HOW IT WORKS", href: `${BASE_PATH}/how-it-works` },
+    { label: "ADVERTISERS", href: `${BASE_PATH}/advertisers` },
+    { label: "FAQs", href: `${BASE_PATH}/faqs` },
 ]
+
+
 const socialLinks = [
-  { label: "LINKEDIN", href: "https://www.linkedin.com/company/sipmedia" },
-  { label: "INSTAGRAM", href: "https://www.instagram.com/sipmedia/" },
-  { label: "PINTEREST", href: "https://www.pinterest.com/sipmedia/" },
-  {
-    label: "OUR STUDIO PLAYLISTS",
-    href: "https://pristinit.com",
-  },
+  { label: "LINKEDIN", href: "https://www.linkedin.com" },
+  { label: "INSTAGRAM", href: "https://www.instagram.com" },
+  { label: "PINTEREST", href: "https://www.pinterest.com" },
 ]
 
 export function SiteFooter() {
   return (
+    <>
     <footer className="mx-auto max-w-screen-2xl px-6 pb-12 pt-8 md:px-10">
       <div className="grid grid-cols-1 gap-12 border-t border-foreground/20 pt-12 md:grid-cols-4">
         <div>
@@ -43,7 +43,7 @@ export function SiteFooter() {
             SIGN UP FOR OUR NEWSLETTER
           </p>
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted-foreground">
-            Be the first to see our latest launches, ongoing projects, and mindful studio moments.
+           Be the first to know about new café partnerships, advertiser campaigns, and coffee cup advertising news from SipMedia.
           </p>
           <form className="mt-5 flex max-w-sm items-center gap-2">
             <input
@@ -82,11 +82,45 @@ export function SiteFooter() {
         </div>
       </div>
 
-      <div className="mt-12 flex flex-col gap-2 border-t border-foreground/20 pt-6 text-xs tracking-widest text-foreground/60 sm:flex-row sm:items-center sm:justify-between">
+      {/* <div className="mt-12 flex flex-col gap-2 border-t border-foreground/20 pt-6 text-xs tracking-widest text-foreground/60 sm:flex-row sm:items-center sm:justify-between">
         
         <p>&copy;2026 SIP MEDIA AGENCY, LLC.</p>
         <p>PROUDLY DEVELOPED BY PRISTINIT</p>
-      </div>
+      </div> */}
     </footer>
+    <div className="bg-black py-6">
+  <div
+    className="
+      mx-auto
+      flex
+      max-w-screen-2xl
+      flex-col
+      items-center
+      justify-center
+      gap-3
+      px-6
+      text-center
+      text-xs
+      tracking-widest
+      text-white/70
+      md:px-10
+      sm:flex-row
+      sm:justify-between
+      sm:text-left
+    "
+  >
+    <p>&copy; 2026 SIP MEDIA AGENCY, LLC.</p>
+
+    <a
+      href="https://pristinit.com"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="transition-colors hover:text-accent"
+    >
+      PROUDLY DEVELOPED BY PRISTINIT.COM
+    </a>
+  </div>
+</div>
+</>
   )
 }

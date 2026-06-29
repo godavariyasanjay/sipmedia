@@ -9,7 +9,7 @@ export function FaqAccordion({ items }: { items: Faq[] }) {
   const [open, setOpen] = useState<number | null>(0)
 
   return (
-    <div className="mt-10 border-t border-foreground/15">
+    <div className="mt-6 border-t border-foreground/15">
       {items.map((item, i) => {
         const isOpen = open === i
         return (
